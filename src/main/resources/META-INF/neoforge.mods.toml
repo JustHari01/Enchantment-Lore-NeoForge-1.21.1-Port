@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="enchantment_lore"
+version="1.4.1-alpha.1"
+displayName="Enchantment Lore (Unofficial NeoForge Port)"
+authors="Will (supersaiyansubtlety), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/enchantment-lore"
+description="Unofficial, AI-assisted NeoForge adaptation. Client-only Alpha. Use a held enchanted book to open a read-only vanilla book screen with English lore and live enchantment facts. No server requirement or stock changes."
+[[dependencies.enchantment_lore]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.enchantment_lore]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,9 @@
+Enchantment Lore 1.4.1, Copyright (c) 2024 Will (supersaiyansubtlety).
+Original fictional English enchantment lore by sailKite, credited in official upstream documentation.
+Original project: https://modrinth.com/mod/enchantment-lore
+Exact source: https://gitlab.com/supersaiyansubtlety/enchantment_lore/-/tree/75ecc62aef73d8fd797f2761c3cc54ba55e5da40
+Complete MIT terms included in LICENSE.
+
+Unofficial, AI-assisted client Alpha for Minecraft 1.21.1, NeoForge 21.1.268 and Java 21. It opens the genuine vanilla book reader using an enchanted book without converting or consuming any item.
+The included English vanilla stories preserve upstream text under MIT; the vanished Sweeping Edge alias is only mapped if the official title confirms it. Text that lacks a story visibly falls back instead of inventing a description. Numerical assertions come from the loaded registry (book level and definition cap), not stale legacy guide paragraphs. Includes no Crowdin translations, third-party mod descriptions, upstream graphics, or bundled libraries.
+This Alpha does not implement the upstream server-only dummy lectern reader. Install where you want to read, on the client. No custom packets or server inventory changes are added.
